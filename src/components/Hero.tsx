@@ -16,6 +16,12 @@ export function Hero() {
         </p>
 
         <h1 className="mt-6 text-[clamp(2.75rem,8vw,5.75rem)] font-semibold leading-[0.95] tracking-[-0.04em]">
+          <span
+            className="rise mb-5 block text-xl font-medium tracking-tight text-fg sm:text-2xl"
+            style={{ "--d": "140ms" } as React.CSSProperties}
+          >
+            {site.name}
+          </span>
           {hero.title.map((line, i) => (
             <span
               key={line}

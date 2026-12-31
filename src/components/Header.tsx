@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { site } from "@/content/site";
+import { Mark } from "./Mark";
 
 const links = [
   { id: "about", label: "About" },
@@ -45,8 +46,16 @@ export function Header() {
       }`}
     >
       <nav className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
-        <a href="#top" className="font-mono text-sm tracking-tight text-fg" onClick={() => setOpen(false)}>
-          harun<span className="text-accent">.</span>onur
+        <a
+          href="#top"
+          aria-label={`${site.name}, back to top`}
+          className="group flex items-center gap-2.5 font-mono text-sm tracking-tight text-fg"
+          onClick={() => setOpen(false)}
+        >
+          <Mark className="size-6 transition-transform duration-300 group-hover:-rotate-6" />
+          <span>
+            harun<span className="text-accent">.</span>onur
+          </span>
         </a>
 
         <ul className="hidden items-center gap-1 sm:flex">

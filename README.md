@@ -22,3 +22,13 @@ npm run lint
 ```
 
 The old `/about` and `/projects` URLs redirect to the matching sections (see `next.config.ts`).
+
+## SEO and icons
+
+- Metadata, Open Graph and Twitter cards: `src/app/layout.tsx`
+- Share image (1200×630), generated at build: `src/app/opengraph-image.tsx`
+- Structured data (WebSite, ProfilePage, Person): `src/lib/seo.ts`
+- `sitemap.xml`, `robots.txt` and the web app manifest: `src/app/sitemap.ts`, `robots.ts`, `manifest.ts`
+- Icons: `src/app/icon.svg` (source), `favicon.ico`, `apple-icon.png`, and maskable PNGs in `public/`
+
+To verify the site in Google Search Console or Bing Webmaster Tools, paste the code into `metadata.verification` in `layout.tsx`.
